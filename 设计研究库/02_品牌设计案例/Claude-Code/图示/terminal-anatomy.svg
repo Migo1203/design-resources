@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 490" width="1120" height="490" role="img" aria-labelledby="title desc">
+  <title id="title">Claude Code 个案研究：终端视觉的三层分工</title>
+  <desc id="desc">原创示意，不使用原作字标。上方状态说明，中间为块状标题，下方是实际操作提示。右侧说明每层职责。</desc>
+  <rect width="1120" height="490" fill="#faf9f3"/>
+  <g fill="#222d29" font-family="'Microsoft YaHei UI','Noto Sans SC','PingFang SC',sans-serif">
+    <text x="44" y="44" font-size="15" fill="#174b43" font-weight="700">CASE STUDY  /  CLAUDE CODE</text>
+    <text x="44" y="91" font-size="35" font-weight="700">一个终端窗口，三种信息职责</text>
+    <rect x="44" y="123" width="584" height="292" rx="14" fill="#222d29"/>
+    <rect x="44" y="123" width="584" height="32" rx="14" fill="#394b43"/>
+    <path d="M44 141h584v14H44z" fill="#394b43"/>
+    <g fill="#b4c7bb"><circle cx="65" cy="139" r="4"/><circle cx="80" cy="139" r="4"/><circle cx="95" cy="139" r="4"/></g>
+    <rect x="69" y="175" width="209" height="32" rx="3" fill="none" stroke="#9fb6aa"/>
+    <text x="82" y="196" fill="#e5eee5" font-size="15">欢迎／当前状态</text>
+    <g fill="#bee1cb"><path d="M69 230h34l13 13v22l-13 13H69zm14 12v24h15l5-5v-14l-5-5z M126 230h47v12h-33v6h25v11h-25v7h33v12h-47z M183 230h14l10 15 10-15h14v48h-13v-26l-11 13-11-13v26h-13z M241 230h47v48h-47zm14 12v24h19v-24z"/><path d="M69 287h47v12H83v24h33v12H69z M126 287h47v48h-47zm14 12v24h19v-24z M183 287h33l13 13v24l-11 11h-35zm14 12v24h15l4-5v-14l-5-5z M239 287h46v12h-32v6h24v11h-24v7h32v12h-46z" fill-rule="evenodd"/></g>
+    <text x="69" y="378" fill="#e5eee5" font-size="17">›  确认并继续</text>
+    <g stroke="#9baba0" stroke-width="1.5" stroke-dasharray="4 5"><path d="M278 191H674"/><path d="M307 270H674"/><path d="M201 372H674"/></g>
+    <g fill="#174b43"><circle cx="694" cy="191" r="15"/><circle cx="694" cy="270" r="15"/><circle cx="694" cy="372" r="15"/></g>
+    <g fill="#fff" font-size="15" text-anchor="middle" font-weight="700"><text x="694" y="196">1</text><text x="694" y="275">2</text><text x="694" y="377">3</text></g>
+    <g font-size="21" font-weight="700"><text x="724" y="187">状态信息：知道在哪</text><text x="724" y="266">展示标题：记住是谁</text><text x="724" y="368">操作提示：知道下一步</text></g>
+    <g fill="#485952" font-size="16"><text x="724" y="213">小字与边框，交代进入的情境。</text><text x="724" y="292">块状字形只占一个阅读层。</text><text x="724" y="394">提示符对应真实动作，而非装饰。</text></g>
+    <path d="M44 437h1032" stroke="#ced5cd"/>
+    <text x="44" y="466" font-size="15" fill="#485952">研究示意 · 取自 A1 首发图的信息关系；形状、示意字与配色不是官方资产或精确复刻。</text>
+  </g>
+</svg>
