@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计案例研究"
+  short_description: "拆解真实设计案例，核对视觉证据并提炼可用于其他项目的方法"
+  default_prompt: "用 $design-case-study 拆解这个案例，先只分析，不归档。"
