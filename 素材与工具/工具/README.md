@@ -34,5 +34,8 @@
 | [Squoosh](https://squoosh.app/) | 图片压缩与格式比较 | 保留官方入口，没有下载应用或验证此次服务操作。 |
 | [Adobe Color](https://color.adobe.com/create) | 配色探索 | 仅入口；不等于品牌配色确定，也不包含桌面软件。 |
 | [Photopea](https://www.photopea.com/) | 浏览器图像编辑备用工具 | 仅入口；没有入库编辑器、PSD或商用素材，实际复杂PSD兼容性需逐文件验证。 |
+| [Dezigma](https://dezigma.com/en/) | 品牌标志检索／第三方图录：按品牌名找图标、字标组合及可见的历史版本，按条目查看 SVG 或透明 PNG。 | 仅收录入口，不下载素材。[Claude Code 图录示例](https://dezigma.com/en/logos/claude-code/) · [使用条款](https://dezigma.com/en/terms/)。 |
+
+**品牌案例取证：** 找第三方标志图录时可从 Dezigma 查起；用它发现版本与文件线索，再回品牌官网、官方媒体包或品牌规范核对。引用时标注「第三方图录」，不把它当完整 VI 或商用授权。
 
 这些已有导航资源的更完整分类仍见[资源导览](../../资源导览/README.md)。后续只在真实项目需要时核验工具当前功能、收费和数据处理规则。
