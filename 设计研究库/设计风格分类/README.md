@@ -8,6 +8,7 @@
 | [图形与海报式｜Graphic & Poster-led](图形与海报式/README.md) | 主图形、尺度关系、明确焦点 |
 | [终端与工具界面｜Terminal & Tool Interface](终端与工具界面/README.md) | 状态、索引、编辑痕迹与界面秩序 |
 | [像素视觉｜Pixel Visual Language](像素视觉/README.md) | 像素单元、离散网格与模块变化 |
+| [瑞士朋克／新浪潮｜Swiss Punk / New Wave Typography](瑞士朋克与新浪潮/README.md) | 以排版秩序为参照，用尺度、间距、错位、裁切与叠印重组阅读节奏 |
 
 案例先在[研究库](../README.md)查重，正式原档只存一份。选一个最能解释画面组织方式的主分类；混合风格跨目录互链，无法确定先记待确认，不复制图片和分析。分类目录不是正式 YAML 标签，后者仍由[标签词典](../研究模板与索引/标签词典.md)维护。
 
